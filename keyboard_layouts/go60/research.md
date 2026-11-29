@@ -2,7 +2,7 @@
 
 Written 2026-11-29, when the Symbols layer in `james.json` was redesigned. It records what I told the agent about my hands, what the study found, and why the layer looks the way it does, so the next change can start from here.
 
-The full study (corpus, effort model, every candidate layout) is an Amp artifact: <https://ampcode.com/artifacts/go60-symbols-layer-research-measured-model-three-rounds-of-r-5788f548-a063-4f57-b901-c4e9f89b2444>. Only the owner of the Amp thread can open it. The scripts and corpus counts lived in that research thread's sandbox and are not in this repository.
+The full study (corpus, effort model, every candidate layout) is an Amp artifact: <https://ampcode.com/artifacts/go60-symbols-layer-research-measured-model-three-rounds-of-r-5788f548-a063-4f57-b901-c4e9f89b2444>. Only the owner of the Amp thread can open it. The model, search scripts and aggregated corpus counts are in [`symbols-model/`](symbols-model/README.md); score a layout with `cd symbols-model/model && pip install numpy && python3 score_layout.py final`.
 
 ## The layer
 
@@ -17,7 +17,7 @@ Reached with the right thumb (`&sl 1` on position 59). `·` is empty or pass-thr
 
 Rows are top, home, bottom, then the left thumb keys (inner, middle, outer). The left hand is drawn outer pinky column first; the right hand inner index column first. `⌫` Backspace, `⌦` Delete, `⇥` Tab, `⇤` Shift-Tab. The number row and the row below the bottom row hold no symbols.
 
-This is the study's "B-min" layout (score 334.2) with three hand-made changes that were not rescored: `[ ]` and `{ }` are closing-first, and `!` and `?` are swapped. All three keep each symbol on the same finger, so the expected change is a point or two at most.
+This is the study's "B-min" layout (score 334.2) with three hand-made changes: `[ ]` and `{ }` are closing-first, and `!` and `?` are swapped. It scores 334.6 (Elixir 440.5, C# 307.3, TS 427.5, JS 468.9, English 73.7).
 
 From the layout that was on the keyboard before (MoErgo editor uuid `f784e0c0-3356-485b-bab0-1bbdcd932f0c`), 18 of 27 symbols move. Staying put: `;` `=` `"` `&` `~` `|` `>` `+` `:`, plus Backspace, Space, Enter and Shift-Tab. Tab and Delete move, and the Ctrl, Alt, Gui and Shift keys on the right top row are gone from this layer.
 

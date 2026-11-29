@@ -1,0 +1,1248 @@
+[
+ {
+  "repo": "AvaloniaUI/Avalonia",
+  "head": "d9b74ee87416acc91230482f1d210b3d15700431",
+  "head_date": "2026-11-28",
+  "oldest_commit_in_clone": "2026-01-05",
+  "commits_2026_nonboundary": 957,
+  "langs": {
+   "csharp": {
+    "files": 521,
+    "chars": 3010498,
+    "files_candidates": 2465
+   },
+   "prose": {
+    "files": 16,
+    "chars": 39721,
+    "files_candidates": 16
+   },
+   "ts": {
+    "files": 12,
+    "chars": 52097,
+    "files_candidates": 12
+   },
+   "js": {
+    "files": 1,
+    "chars": 339,
+    "files_candidates": 1
+   }
+  }
+ },
+ {
+  "repo": "PowerShell/PowerShell",
+  "head": "5fe72b3dfa98de0512497e1f4e4d8aaba99ecd59",
+  "head_date": "2026-11-24",
+  "oldest_commit_in_clone": "2026-01-05",
+  "commits_2026_nonboundary": 330,
+  "langs": {
+   "csharp": {
+    "files": 78,
+    "chars": 3107067,
+    "files_candidates": 99
+   },
+   "prose": {
+    "files": 20,
+    "chars": 77329,
+    "files_candidates": 20
+   }
+  }
+ },
+ {
+  "repo": "QuantConnect/Lean",
+  "head": "c1c7ef32ed2cbcf65c7b81ad73d7f70bce97a3fb",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-02",
+  "commits_2026_nonboundary": 482,
+  "langs": {
+   "csharp": {
+    "files": 343,
+    "chars": 3003968,
+    "files_candidates": 1595
+   },
+   "prose": {
+    "files": 4,
+    "chars": 14996,
+    "files_candidates": 4
+   }
+  }
+ },
+ {
+  "repo": "ShareX/ShareX",
+  "head": "49ae7b19b2967cd02c7b29f9bd27e81a2e881e1f",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-02",
+  "commits_2026_nonboundary": 1822,
+  "langs": {
+   "prose": {
+    "files": 9,
+    "chars": 29540,
+    "files_candidates": 9
+   },
+   "csharp": {
+    "files": 528,
+    "chars": 3004120,
+    "files_candidates": 1469
+   }
+  }
+ },
+ {
+  "repo": "TanStack/query",
+  "head": "e7916a9e2eb695531fe3aa7bc9983e3bc734889a",
+  "head_date": "2026-11-28",
+  "oldest_commit_in_clone": "2026-01-11",
+  "commits_2026_nonboundary": 1863,
+  "langs": {
+   "ts": {
+    "files": 679,
+    "chars": 3011282,
+    "files_candidates": 1685
+   },
+   "prose": {
+    "files": 369,
+    "chars": 354496,
+    "files_candidates": 1780
+   },
+   "js": {
+    "files": 39,
+    "chars": 60191,
+    "files_candidates": 210
+   }
+  }
+ },
+ {
+  "repo": "absinthe-graphql/absinthe",
+  "head": "dd09906fa564af0b7b6b3cbc4f8d9144d524dc8d",
+  "head_date": "2026-11-23",
+  "oldest_commit_in_clone": "2026-03-17",
+  "commits_2026_nonboundary": 41,
+  "langs": {
+   "prose": {
+    "files": 6,
+    "chars": 20701,
+    "files_candidates": 6
+   },
+   "elixir": {
+    "files": 57,
+    "chars": 320059,
+    "files_candidates": 57
+   }
+  }
+ },
+ {
+  "repo": "angular/angular",
+  "head": "63fa515ec74cb3690c2c48587d627c0c3120d0f0",
+  "head_date": "2026-11-25",
+  "oldest_commit_in_clone": "2026-01-02",
+  "commits_2026_nonboundary": 3645,
+  "langs": {
+   "ts": {
+    "files": 416,
+    "chars": 3004064,
+    "files_candidates": 2810
+   },
+   "prose": {
+    "files": 676,
+    "chars": 1008020,
+    "files_candidates": 1275
+   },
+   "js": {
+    "files": 635,
+    "chars": 1533793,
+    "files_candidates": 706
+   }
+  }
+ },
+ {
+  "repo": "ardalis/CleanArchitecture",
+  "head": "7aa766ab5d66110c30641b8023ed573ed63351cb",
+  "head_date": "2026-11-25",
+  "oldest_commit_in_clone": "2026-01-07",
+  "commits_2026_nonboundary": 86,
+  "langs": {
+   "prose": {
+    "files": 28,
+    "chars": 79226,
+    "files_candidates": 28
+   },
+   "csharp": {
+    "files": 70,
+    "chars": 97101,
+    "files_candidates": 71
+   }
+  }
+ },
+ {
+  "repo": "ash-project/ash",
+  "head": "e00588bc68490002e9738970754d38c8472e27d6",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-01",
+  "commits_2026_nonboundary": 839,
+  "langs": {
+   "elixir": {
+    "files": 541,
+    "chars": 3004452,
+    "files_candidates": 1127
+   },
+   "prose": {
+    "files": 68,
+    "chars": 279337,
+    "files_candidates": 74
+   }
+  }
+ },
+ {
+  "repo": "axios/axios",
+  "head": "71c87d506567e2fe37ba9f6fae6a4fc9411583d0",
+  "head_date": "2026-11-26",
+  "oldest_commit_in_clone": "2026-01-26",
+  "commits_2026_nonboundary": 479,
+  "langs": {
+   "prose": {
+    "files": 159,
+    "chars": 334444,
+    "files_candidates": 159
+   },
+   "js": {
+    "files": 232,
+    "chars": 1196944,
+    "files_candidates": 235
+   },
+   "ts": {
+    "files": 32,
+    "chars": 127121,
+    "files_candidates": 32
+   }
+  }
+ },
+ {
+  "repo": "bitwarden/server",
+  "head": "174814f0989e23952d96226294e7b3c539c894d5",
+  "head_date": "2026-11-28",
+  "oldest_commit_in_clone": "2026-01-02",
+  "commits_2026_nonboundary": 1670,
+  "langs": {
+   "csharp": {
+    "files": 579,
+    "chars": 3020611,
+    "files_candidates": 3715
+   },
+   "prose": {
+    "files": 82,
+    "chars": 229307,
+    "files_candidates": 83
+   },
+   "js": {
+    "files": 16,
+    "chars": 33884,
+    "files_candidates": 16
+   }
+  }
+ },
+ {
+  "repo": "dotnet/aspnetcore",
+  "head": "9c439dc897a433227a8f72417a879e6bd2c0358a",
+  "head_date": "2026-11-28",
+  "oldest_commit_in_clone": "2026-01-02",
+  "commits_2026_nonboundary": 2155,
+  "langs": {
+   "ts": {
+    "files": 111,
+    "chars": 977522,
+    "files_candidates": 112
+   },
+   "csharp": {
+    "files": 259,
+    "chars": 3008874,
+    "files_candidates": 2321
+   },
+   "js": {
+    "files": 38,
+    "chars": 200657,
+    "files_candidates": 42
+   },
+   "prose": {
+    "files": 99,
+    "chars": 265418,
+    "files_candidates": 99
+   }
+  }
+ },
+ {
+  "repo": "dotnet/maui",
+  "head": "34964bfc72f1a232aa7bd6360129ade65f793c14",
+  "head_date": "2026-11-28",
+  "oldest_commit_in_clone": "2026-01-06",
+  "commits_2026_nonboundary": 3052,
+  "langs": {
+   "prose": {
+    "files": 149,
+    "chars": 546664,
+    "files_candidates": 149
+   },
+   "csharp": {
+    "files": 557,
+    "chars": 2999639,
+    "files_candidates": 4698
+   },
+   "js": {
+    "files": 8,
+    "chars": 54680,
+    "files_candidates": 9
+   },
+   "ts": {
+    "files": 1,
+    "chars": 9898,
+    "files_candidates": 1
+   }
+  }
+ },
+ {
+  "repo": "drizzle-team/drizzle-orm",
+  "head": "3bcb6a27ec1f4f1602aeeb0af2f5aec61010d72d",
+  "head_date": "2026-11-13",
+  "oldest_commit_in_clone": "2026-02-09",
+  "commits_2026_nonboundary": 14,
+  "langs": {
+   "ts": {
+    "files": 28,
+    "chars": 778748,
+    "files_candidates": 28
+   },
+   "prose": {
+    "files": 4,
+    "chars": 3843,
+    "files_candidates": 4
+   }
+  }
+ },
+ {
+  "repo": "elixir-ecto/ecto",
+  "head": "a520536f1ef403e7894339d3a35b6184f8a6854f",
+  "head_date": "2026-11-24",
+  "oldest_commit_in_clone": "2026-01-05",
+  "commits_2026_nonboundary": 107,
+  "langs": {
+   "elixir": {
+    "files": 77,
+    "chars": 1856364,
+    "files_candidates": 77
+   },
+   "prose": {
+    "files": 2,
+    "chars": 18866,
+    "files_candidates": 2
+   }
+  }
+ },
+ {
+  "repo": "elixir-lang/elixir",
+  "head": "9bf33749750e62a20f9c3299aa2b21ee73d802af",
+  "head_date": "2026-11-28",
+  "oldest_commit_in_clone": "2026-01-02",
+  "commits_2026_nonboundary": 1312,
+  "langs": {
+   "elixir": {
+    "files": 142,
+    "chars": 3003857,
+    "files_candidates": 359
+   },
+   "prose": {
+    "files": 34,
+    "chars": 203624,
+    "files_candidates": 35
+   }
+  }
+ },
+ {
+  "repo": "elixir-nx/nx",
+  "head": "58fb65afb5db91a1ba2ec7f9d9b13d8d92d066bc",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-21",
+  "commits_2026_nonboundary": 183,
+  "langs": {
+   "elixir": {
+    "files": 122,
+    "chars": 1807767,
+    "files_candidates": 122
+   },
+   "prose": {
+    "files": 13,
+    "chars": 20444,
+    "files_candidates": 13
+   }
+  }
+ },
+ {
+  "repo": "elixir-plug/plug",
+  "head": "f6cb9a9d8d001ed3a5e011312e7bd4726d7f124e",
+  "head_date": "2026-11-18",
+  "oldest_commit_in_clone": "2026-01-09",
+  "commits_2026_nonboundary": 56,
+  "langs": {
+   "elixir": {
+    "files": 42,
+    "chars": 461731,
+    "files_candidates": 42
+   },
+   "prose": {
+    "files": 2,
+    "chars": 19202,
+    "files_candidates": 2
+   }
+  }
+ },
+ {
+  "repo": "eslint/eslint",
+  "head": "e369c141c215a3a2a981bad443c3c0199bc6c0a5",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-04",
+  "commits_2026_nonboundary": 593,
+  "langs": {
+   "js": {
+    "files": 203,
+    "chars": 3060580,
+    "files_candidates": 320
+   },
+   "ts": {
+    "files": 3,
+    "chars": 61610,
+    "files_candidates": 3
+   },
+   "prose": {
+    "files": 116,
+    "chars": 419840,
+    "files_candidates": 116
+   }
+  }
+ },
+ {
+  "repo": "excalidraw/excalidraw",
+  "head": "f4e5226a3d84d51758e5967c23674f3671c11ea5",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-02",
+  "commits_2026_nonboundary": 285,
+  "langs": {
+   "ts": {
+    "files": 284,
+    "chars": 3002967,
+    "files_candidates": 498
+   },
+   "js": {
+    "files": 10,
+    "chars": 59243,
+    "files_candidates": 10
+   },
+   "prose": {
+    "files": 5,
+    "chars": 5546,
+    "files_candidates": 5
+   }
+  }
+ },
+ {
+  "repo": "expressjs/express",
+  "head": "43fca52d28a422c8be48fd489cbd4f2d6152bab6",
+  "head_date": "2026-11-02",
+  "oldest_commit_in_clone": "2026-01-05",
+  "commits_2026_nonboundary": 80,
+  "langs": {
+   "js": {
+    "files": 29,
+    "chars": 206889,
+    "files_candidates": 29
+   },
+   "prose": {
+    "files": 2,
+    "chars": 44803,
+    "files_candidates": 2
+   }
+  }
+ },
+ {
+  "repo": "fastify/fastify",
+  "head": "a94dc370a08975eeb41597e4aa7f4202bcf8942c",
+  "head_date": "2026-11-26",
+  "oldest_commit_in_clone": "2026-01-01",
+  "commits_2026_nonboundary": 341,
+  "langs": {
+   "js": {
+    "files": 122,
+    "chars": 1290301,
+    "files_candidates": 124
+   },
+   "prose": {
+    "files": 41,
+    "chars": 234539,
+    "files_candidates": 42
+   },
+   "ts": {
+    "files": 16,
+    "chars": 142026,
+    "files_candidates": 17
+   }
+  }
+ },
+ {
+  "repo": "files-community/Files",
+  "head": "d06004dac0604c4cfdd8879181ed413fb4aaabb6",
+  "head_date": "2026-11-26",
+  "oldest_commit_in_clone": "2026-01-04",
+  "commits_2026_nonboundary": 653,
+  "langs": {
+   "csharp": {
+    "files": 693,
+    "chars": 3000891,
+    "files_candidates": 984
+   },
+   "prose": {
+    "files": 5,
+    "chars": 9385,
+    "files_candidates": 6
+   }
+  }
+ },
+ {
+  "repo": "firezone/firezone",
+  "head": "eb273671ddc65e2437125f886fde98948fb98f9c",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-02",
+  "commits_2026_nonboundary": 3944,
+  "langs": {
+   "elixir": {
+    "files": 354,
+    "chars": 3009053,
+    "files_candidates": 1189
+   },
+   "prose": {
+    "files": 22,
+    "chars": 55585,
+    "files_candidates": 24
+   },
+   "ts": {
+    "files": 25,
+    "chars": 70873,
+    "files_candidates": 25
+   },
+   "js": {
+    "files": 15,
+    "chars": 57869,
+    "files_candidates": 15
+   }
+  }
+ },
+ {
+  "repo": "honojs/hono",
+  "head": "717dc17cb80bff270ddc557614fe3c3e1b916a1f",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-09",
+  "commits_2026_nonboundary": 482,
+  "langs": {
+   "ts": {
+    "files": 313,
+    "chars": 2420773,
+    "files_candidates": 319
+   },
+   "prose": {
+    "files": 17,
+    "chars": 14712,
+    "files_candidates": 17
+   },
+   "js": {
+    "files": 1,
+    "chars": 733,
+    "files_candidates": 1
+   }
+  }
+ },
+ {
+  "repo": "icsharpcode/ILSpy",
+  "head": "df89b7e9985821a7d0661c340a2d47a60133a4c1",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-13",
+  "commits_2026_nonboundary": 1640,
+  "langs": {
+   "csharp": {
+    "files": 465,
+    "chars": 3011935,
+    "files_candidates": 1537
+   },
+   "prose": {
+    "files": 19,
+    "chars": 31222,
+    "files_candidates": 19
+   }
+  }
+ },
+ {
+  "repo": "immich-app/immich",
+  "head": "24f34078cf61af0ba098fac691fb50131a26cdad",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-01",
+  "commits_2026_nonboundary": 2893,
+  "langs": {
+   "ts": {
+    "files": 602,
+    "chars": 3012162,
+    "files_candidates": 1110
+   },
+   "prose": {
+    "files": 104,
+    "chars": 178395,
+    "files_candidates": 104
+   },
+   "js": {
+    "files": 13,
+    "chars": 22338,
+    "files_candidates": 13
+   }
+  }
+ },
+ {
+  "repo": "jasontaylordev/CleanArchitecture",
+  "head": "f7f977156ccfbea21f5789863acb74bb79c01273",
+  "head_date": "2026-11-23",
+  "oldest_commit_in_clone": "2026-02-18",
+  "commits_2026_nonboundary": 228,
+  "langs": {
+   "prose": {
+    "files": 11,
+    "chars": 16683,
+    "files_candidates": 11
+   },
+   "csharp": {
+    "files": 63,
+    "chars": 73721,
+    "files_candidates": 64
+   },
+   "ts": {
+    "files": 19,
+    "chars": 22948,
+    "files_candidates": 19
+   },
+   "js": {
+    "files": 16,
+    "chars": 27275,
+    "files_candidates": 16
+   }
+  }
+ },
+ {
+  "repo": "jellyfin/jellyfin",
+  "head": "51a3e2d462f9417ab9302b07e220b3eceb503143",
+  "head_date": "2026-11-26",
+  "oldest_commit_in_clone": "2026-01-01",
+  "commits_2026_nonboundary": 1486,
+  "langs": {
+   "csharp": {
+    "files": 429,
+    "chars": 3000929,
+    "files_candidates": 851
+   },
+   "prose": {
+    "files": 5,
+    "chars": 9995,
+    "files_candidates": 5
+   }
+  }
+ },
+ {
+  "repo": "livebook-dev/livebook",
+  "head": "a1cef4e603f71bcd2493928fc52630cabd818cc7",
+  "head_date": "2026-11-24",
+  "oldest_commit_in_clone": "2026-01-01",
+  "commits_2026_nonboundary": 184,
+  "langs": {
+   "elixir": {
+    "files": 166,
+    "chars": 2014486,
+    "files_candidates": 166
+   },
+   "prose": {
+    "files": 14,
+    "chars": 25650,
+    "files_candidates": 14
+   },
+   "js": {
+    "files": 19,
+    "chars": 117814,
+    "files_candidates": 19
+   }
+  }
+ },
+ {
+  "repo": "louislam/uptime-kuma",
+  "head": "ddbf68609cb76b0f85736ccbcf5683a2e4b9b442",
+  "head_date": "2026-11-28",
+  "oldest_commit_in_clone": "2026-01-01",
+  "commits_2026_nonboundary": 1010,
+  "langs": {
+   "js": {
+    "files": 406,
+    "chars": 1287107,
+    "files_candidates": 409
+   },
+   "prose": {
+    "files": 12,
+    "chars": 35496,
+    "files_candidates": 12
+   },
+   "ts": {
+    "files": 82,
+    "chars": 351845,
+    "files_candidates": 82
+   }
+  }
+ },
+ {
+  "repo": "microsoft/semantic-kernel",
+  "head": "e370432d6881409c6bd6ec05653bc88913562b4c",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-14",
+  "commits_2026_nonboundary": 357,
+  "langs": {
+   "prose": {
+    "files": 39,
+    "chars": 119112,
+    "files_candidates": 39
+   },
+   "csharp": {
+    "files": 330,
+    "chars": 3000776,
+    "files_candidates": 334
+   },
+   "js": {
+    "files": 4,
+    "chars": 13910,
+    "files_candidates": 4
+   }
+  }
+ },
+ {
+  "repo": "microsoft/vscode",
+  "head": "4d934bdce209899be06748e06c7b83347c677a38",
+  "head_date": "2026-11-28",
+  "oldest_commit_in_clone": "2026-01-01",
+  "commits_2026_nonboundary": 24284,
+  "langs": {
+   "ts": {
+    "files": 173,
+    "chars": 3028649,
+    "files_candidates": 11409
+   },
+   "prose": {
+    "files": 237,
+    "chars": 1000615,
+    "files_candidates": 296
+   },
+   "js": {
+    "files": 36,
+    "chars": 577862,
+    "files_candidates": 37
+   },
+   "csharp": {
+    "files": 1,
+    "chars": 7427,
+    "files_candidates": 1
+   }
+  }
+ },
+ {
+  "repo": "mrdoob/three.js",
+  "head": "c3c69abae1440acff276409de4544e2b943fe789",
+  "head_date": "2026-11-28",
+  "oldest_commit_in_clone": "2026-01-01",
+  "commits_2026_nonboundary": 2221,
+  "langs": {
+   "js": {
+    "files": 320,
+    "chars": 3012218,
+    "files_candidates": 1137
+   },
+   "prose": {
+    "files": 482,
+    "chars": 1000905,
+    "files_candidates": 846
+   }
+  }
+ },
+ {
+  "repo": "mui/material-ui",
+  "head": "a26374c0ffa5e7e574ca2bea93fe6770d414bfe3",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-02",
+  "commits_2026_nonboundary": 1417,
+  "langs": {
+   "prose": {
+    "files": 313,
+    "chars": 1001606,
+    "files_candidates": 335
+   },
+   "js": {
+    "files": 3706,
+    "chars": 2994014,
+    "files_candidates": 11986
+   },
+   "ts": {
+    "files": 1324,
+    "chars": 2998964,
+    "files_candidates": 2578
+   }
+  }
+ },
+ {
+  "repo": "n8n-io/n8n",
+  "head": "bea275d72a3f5647ba947e7123f094ca661de91c",
+  "head_date": "2026-11-28",
+  "oldest_commit_in_clone": "2026-01-02",
+  "commits_2026_nonboundary": 11250,
+  "langs": {
+   "ts": {
+    "files": 467,
+    "chars": 3009430,
+    "files_candidates": 22504
+   },
+   "js": {
+    "files": 371,
+    "chars": 2044644,
+    "files_candidates": 378
+   },
+   "prose": {
+    "files": 352,
+    "chars": 1020519,
+    "files_candidates": 515
+   }
+  }
+ },
+ {
+  "repo": "nodejs/node",
+  "head": "d3f854569bc1093087ab7989b636c43c0f936e43",
+  "head_date": "2026-11-28",
+  "oldest_commit_in_clone": "2026-01-01",
+  "commits_2026_nonboundary": 4108,
+  "langs": {
+   "js": {
+    "files": 690,
+    "chars": 2999865,
+    "files_candidates": 3434
+   },
+   "prose": {
+    "files": 68,
+    "chars": 1005527,
+    "files_candidates": 121
+   }
+  }
+ },
+ {
+  "repo": "oban-bg/oban",
+  "head": "5203d0c7b16eb97c7cc9cf0a6a34cc6c0ce61701",
+  "head_date": "2026-11-24",
+  "oldest_commit_in_clone": "2026-01-08",
+  "commits_2026_nonboundary": 182,
+  "langs": {
+   "elixir": {
+    "files": 79,
+    "chars": 514810,
+    "files_candidates": 79
+   },
+   "prose": {
+    "files": 24,
+    "chars": 62730,
+    "files_candidates": 24
+   }
+  }
+ },
+ {
+  "repo": "phoenixframework/phoenix",
+  "head": "e0ae76ec71b898caa1b7cfaface9f581b38a166b",
+  "head_date": "2026-11-25",
+  "oldest_commit_in_clone": "2026-01-01",
+  "commits_2026_nonboundary": 286,
+  "langs": {
+   "elixir": {
+    "files": 140,
+    "chars": 1227985,
+    "files_candidates": 141
+   },
+   "js": {
+    "files": 17,
+    "chars": 352776,
+    "files_candidates": 17
+   },
+   "prose": {
+    "files": 46,
+    "chars": 226009,
+    "files_candidates": 46
+   }
+  }
+ },
+ {
+  "repo": "phoenixframework/phoenix_live_view",
+  "head": "62674c2226ada1770c8d5e10920014c9a9e4b091",
+  "head_date": "2026-11-24",
+  "oldest_commit_in_clone": "2026-01-07",
+  "commits_2026_nonboundary": 463,
+  "langs": {
+   "elixir": {
+    "files": 151,
+    "chars": 1671147,
+    "files_candidates": 151
+   },
+   "js": {
+    "files": 45,
+    "chars": 866573,
+    "files_candidates": 45
+   },
+   "ts": {
+    "files": 40,
+    "chars": 535461,
+    "files_candidates": 40
+   },
+   "prose": {
+    "files": 15,
+    "chars": 73491,
+    "files_candidates": 15
+   }
+  }
+ },
+ {
+  "repo": "plausible/analytics",
+  "head": "06efc5e79afe877d7399ad2af320eff5488271bc",
+  "head_date": "2026-11-26",
+  "oldest_commit_in_clone": "2026-01-03",
+  "commits_2026_nonboundary": 602,
+  "langs": {
+   "elixir": {
+    "files": 419,
+    "chars": 3001126,
+    "files_candidates": 736
+   },
+   "ts": {
+    "files": 206,
+    "chars": 1108382,
+    "files_candidates": 206
+   },
+   "js": {
+    "files": 25,
+    "chars": 68241,
+    "files_candidates": 25
+   },
+   "prose": {
+    "files": 6,
+    "chars": 18644,
+    "files_candidates": 6
+   }
+  }
+ },
+ {
+  "repo": "ppy/osu",
+  "head": "0e4ca6cdad460a404ed09081e701c5075f766e31",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-01",
+  "commits_2026_nonboundary": 1021,
+  "langs": {
+   "csharp": {
+    "files": 550,
+    "chars": 3003143,
+    "files_candidates": 1816
+   },
+   "prose": {
+    "files": 2,
+    "chars": 9776,
+    "files_candidates": 2
+   }
+  }
+ },
+ {
+  "repo": "prettier/prettier",
+  "head": "ecd7fc5529548a6f9df4f82dce9c023d8b696fd0",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-02",
+  "commits_2026_nonboundary": 1316,
+  "langs": {
+   "js": {
+    "files": 1449,
+    "chars": 2249451,
+    "files_candidates": 1503
+   },
+   "prose": {
+    "files": 92,
+    "chars": 290106,
+    "files_candidates": 102
+   },
+   "ts": {
+    "files": 74,
+    "chars": 43323,
+    "files_candidates": 82
+   }
+  }
+ },
+ {
+  "repo": "react/react",
+  "head": "edae846a9a17442c00429f2b15375afbfa0376c9",
+  "head_date": "2026-11-25",
+  "oldest_commit_in_clone": "2026-01-06",
+  "commits_2026_nonboundary": 562,
+  "langs": {
+   "js": {
+    "files": 232,
+    "chars": 3004620,
+    "files_candidates": 864
+   },
+   "prose": {
+    "files": 115,
+    "chars": 336982,
+    "files_candidates": 115
+   },
+   "ts": {
+    "files": 141,
+    "chars": 1686583,
+    "files_candidates": 141
+   }
+  }
+ },
+ {
+  "repo": "shadcn-ui/ui",
+  "head": "0e5b2e621a9ee4cf6a604bbe6c5c0d5b70561eb4",
+  "head_date": "2026-11-25",
+  "oldest_commit_in_clone": "2026-01-02",
+  "commits_2026_nonboundary": 1165,
+  "langs": {
+   "ts": {
+    "files": 952,
+    "chars": 2995821,
+    "files_candidates": 3666
+   },
+   "prose": {
+    "files": 47,
+    "chars": 91143,
+    "files_candidates": 51
+   },
+   "js": {
+    "files": 21,
+    "chars": 32184,
+    "files_candidates": 27
+   }
+  }
+ },
+ {
+  "repo": "supabase/realtime",
+  "head": "ccb1bf8c47e34fc3d29710935972244d2437086d",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-05",
+  "commits_2026_nonboundary": 1173,
+  "langs": {
+   "elixir": {
+    "files": 379,
+    "chars": 3002752,
+    "files_candidates": 510
+   },
+   "prose": {
+    "files": 19,
+    "chars": 72911,
+    "files_candidates": 20
+   },
+   "ts": {
+    "files": 23,
+    "chars": 127946,
+    "files_candidates": 23
+   },
+   "js": {
+    "files": 4,
+    "chars": 25347,
+    "files_candidates": 4
+   }
+  }
+ },
+ {
+  "repo": "supabase/supabase",
+  "head": "fa9594b21317f6042c389014d7e797224ba734a9",
+  "head_date": "2026-11-28",
+  "oldest_commit_in_clone": "2026-01-02",
+  "commits_2026_nonboundary": 6276,
+  "langs": {
+   "ts": {
+    "files": 838,
+    "chars": 3014076,
+    "files_candidates": 8033
+   },
+   "js": {
+    "files": 104,
+    "chars": 269831,
+    "files_candidates": 109
+   },
+   "prose": {
+    "files": 187,
+    "chars": 412901,
+    "files_candidates": 212
+   },
+   "elixir": {
+    "files": 1,
+    "chars": 1048,
+    "files_candidates": 1
+   }
+  }
+ },
+ {
+  "repo": "sveltejs/svelte",
+  "head": "fd610a266ff5d9ff6fdb502c2987997049ca991c",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-03",
+  "commits_2026_nonboundary": 752,
+  "langs": {
+   "js": {
+    "files": 980,
+    "chars": 2293315,
+    "files_candidates": 994
+   },
+   "ts": {
+    "files": 44,
+    "chars": 250029,
+    "files_candidates": 44
+   },
+   "prose": {
+    "files": 60,
+    "chars": 190604,
+    "files_candidates": 69
+   }
+  }
+ },
+ {
+  "repo": "teslamate-org/teslamate",
+  "head": "d1889a2079205a17a39ecf4a51ed0beec50d49b4",
+  "head_date": "2026-11-28",
+  "oldest_commit_in_clone": "2026-01-04",
+  "commits_2026_nonboundary": 631,
+  "langs": {
+   "prose": {
+    "files": 23,
+    "chars": 51252,
+    "files_candidates": 23
+   },
+   "elixir": {
+    "files": 193,
+    "chars": 1224640,
+    "files_candidates": 194
+   },
+   "js": {
+    "files": 7,
+    "chars": 20528,
+    "files_candidates": 7
+   }
+  }
+ },
+ {
+  "repo": "trpc/trpc",
+  "head": "d9f9ca986a34a4af54ca606bb299436bc610ce53",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-03",
+  "commits_2026_nonboundary": 613,
+  "langs": {
+   "ts": {
+    "files": 683,
+    "chars": 3008832,
+    "files_candidates": 1041
+   },
+   "prose": {
+    "files": 243,
+    "chars": 340036,
+    "files_candidates": 244
+   },
+   "js": {
+    "files": 1,
+    "chars": 335,
+    "files_candidates": 1
+   }
+  }
+ },
+ {
+  "repo": "typicode/json-server",
+  "head": "89a34a44b7a6a5311dc84f3b8a1b8b45c0905aea",
+  "head_date": "2026-03-23",
+  "oldest_commit_in_clone": "2026-01-12",
+  "commits_2026_nonboundary": 46,
+  "langs": {
+   "ts": {
+    "files": 15,
+    "chars": 39131,
+    "files_candidates": 15
+   },
+   "prose": {
+    "files": 1,
+    "chars": 2002,
+    "files_candidates": 1
+   }
+  }
+ },
+ {
+  "repo": "vitejs/vite",
+  "head": "7d0c054f41ba1107a1d7d9ddae23930d9d6b4f8e",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-06",
+  "commits_2026_nonboundary": 1167,
+  "langs": {
+   "prose": {
+    "files": 60,
+    "chars": 283196,
+    "files_candidates": 61
+   },
+   "ts": {
+    "files": 363,
+    "chars": 2572594,
+    "files_candidates": 364
+   },
+   "js": {
+    "files": 154,
+    "chars": 169870,
+    "files_candidates": 157
+   }
+  }
+ },
+ {
+  "repo": "vuejs/core",
+  "head": "f03b8ef784ff258dd84f5107d91534d437bbf378",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-07",
+  "commits_2026_nonboundary": 432,
+  "langs": {
+   "ts": {
+    "files": 215,
+    "chars": 2956423,
+    "files_candidates": 215
+   },
+   "prose": {
+    "files": 9,
+    "chars": 32462,
+    "files_candidates": 9
+   },
+   "js": {
+    "files": 2,
+    "chars": 16112,
+    "files_candidates": 2
+   }
+  }
+ },
+ {
+  "repo": "webpack/webpack",
+  "head": "d099046f46c54f11653b640045943f6449a38112",
+  "head_date": "2026-11-27",
+  "oldest_commit_in_clone": "2026-01-12",
+  "commits_2026_nonboundary": 2468,
+  "langs": {
+   "js": {
+    "files": 1499,
+    "chars": 3057106,
+    "files_candidates": 8386
+   },
+   "ts": {
+    "files": 21,
+    "chars": 227670,
+    "files_candidates": 21
+   },
+   "prose": {
+    "files": 137,
+    "chars": 144293,
+    "files_candidates": 139
+   }
+  }
+ }
+]
