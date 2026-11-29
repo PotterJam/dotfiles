@@ -52,6 +52,7 @@ symbols-model/
 | `report.py` | `pos`, `relearn` (moved symbols and % of keystrokes), `seqcosts` (cost by term and by 3-key window), `rec_card` (by language, worst pairs). |
 | `analyze.py`, `classify.py`, `worst.py` | Helpers for worst sequences and for labelling how a bigram is typed (roll, same-finger, ...). |
 | `score_layout.py` | **Command-line scorer** (below). |
+| `elixir_search.py` | Elixir-focused search: anneals on a 75% Elixir / 10% C# / 15% English mix with a penalty if C# goes over 330; `--prefs` forbids `}` on a thumb and `-` on the right. Results are the `elixir` and `elixir_free` named layouts. |
 | `experiments7.py` | Round 4 annealing from the flashed layer (`main`: Backspace on 31 / 20, loose and strict pairs; `left`: `( )` kept on left fingers). |
 | `exp8.py` | Round 4 update, row 5 and the number row forbidden: variants `M MS N NS X XS` (see its docstring). Batch `main`. |
 | `r13_*.py` | Round 4: `r13_base` (flashed score and move counts of named layouts), `r13_seeds`/`r13_xseeds` (seed pools), `r13_ils` (hard-move-budget search), `r13_frontier` (best score per number of moved symbols), `r13_report` (cards). |

@@ -3,10 +3,10 @@
   "keyboard": "go60",
   "firmware_api_version": "1",
   "locale": "en-US",
-  "uuid": "3bdd56ef-4e31-40b8-9258-96540fc51a27",
+  "uuid": "a2a0c6a8-1940-405f-a7b4-88c3490209bf",
   "parent_uuid": "f784e0c0-3356-485b-bab0-1bbdcd932f0c",
   "unlisted": false,
-  "date": 1790852429,
+  "date": 1795967857,
   "creator": "rhizo",
   "title": "PotterJam GO60 Gallium",
   "notes": "Gallium layout optimised for programming.",
@@ -533,34 +533,34 @@
         "value": "&trans"
       },
       {
-        "value": "&none"
+        "value": "&trans"
       },
       {
-        "value": "&none"
+        "value": "&trans"
       },
       {
-        "value": "&none"
+        "value": "&trans"
       },
       {
-        "value": "&none"
+        "value": "&trans"
       },
       {
-        "value": "&none"
+        "value": "&trans"
       },
       {
-        "value": "&none"
+        "value": "&trans"
       },
       {
-        "value": "&none"
+        "value": "&trans"
       },
       {
-        "value": "&none"
+        "value": "&trans"
       },
       {
-        "value": "&none"
+        "value": "&trans"
       },
       {
-        "value": "&none"
+        "value": "&trans"
       },
       {
         "value": "&trans"
@@ -617,12 +617,7 @@
         "value": "&kp",
         "params": [
           {
-            "value": "LS",
-            "params": [
-              {
-                "value": "N3"
-              }
-            ]
+            "value": "BSLH"
           }
         ]
       },
@@ -669,7 +664,12 @@
         "value": "&kp",
         "params": [
           {
-            "value": "BSLH"
+            "value": "LS",
+            "params": [
+              {
+                "value": "N2"
+              }
+            ]
           }
         ]
       },
@@ -756,7 +756,7 @@
             "value": "LS",
             "params": [
               {
-                "value": "N2"
+                "value": "N3"
               }
             ]
           }
@@ -1072,12 +1072,7 @@
         "value": "&none"
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "BSPC"
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&none"
@@ -1089,13 +1084,13 @@
         "value": "&trans"
       },
       {
-        "value": "&none"
+        "value": "&trans"
       },
       {
         "value": "&kp",
         "params": [
           {
-            "value": "MINUS"
+            "value": "COMMA"
           }
         ]
       },
@@ -1138,27 +1133,12 @@
         "value": "&kp",
         "params": [
           {
-            "value": "LS",
-            "params": [
-              {
-                "value": "N9"
-              }
-            ]
+            "value": "BSPC"
           }
         ]
       },
       {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "LS",
-            "params": [
-              {
-                "value": "N0"
-              }
-            ]
-          }
-        ]
+        "value": "&none"
       },
       {
         "value": "&kp",
@@ -1186,12 +1166,7 @@
         "value": "&kp",
         "params": [
           {
-            "value": "LS",
-            "params": [
-              {
-                "value": "EQUAL"
-              }
-            ]
+            "value": "FSLH"
           }
         ]
       },
@@ -1223,15 +1198,14 @@
         "value": "&kp",
         "params": [
           {
-            "value": "FSLH"
+            "value": "LS",
+            "params": [
+              {
+                "value": "EQUAL"
+              }
+            ]
           }
         ]
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&none"
       },
       {
         "value": "&kp",
@@ -1240,6 +1214,17 @@
             "value": "DEL"
           }
         ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "TAB"
+          }
+        ]
+      },
+      {
+        "value": "&none"
       },
       {
         "value": "&trans"
@@ -1288,7 +1273,7 @@
         "value": "&kp",
         "params": [
           {
-            "value": "COMMA"
+            "value": "MINUS"
           }
         ]
       },

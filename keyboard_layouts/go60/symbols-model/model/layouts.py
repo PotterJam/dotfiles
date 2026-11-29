@@ -55,6 +55,15 @@ def get(name):
 Rows: top = keys 12-17 then 18-22; home = 24-29 then 30-34; bottom = 36-41 then 42-44 (Delete, Tab, Shift-Tab; not scored); thumbs = 54, 55, 56.
 Tokens: a symbol, a dot for an empty key or one that holds no layer symbol, ⌫ Backspace, ␣ Space, ⏎ Enter, ⌦ Delete, ⇥ Tab, ⇤ Shift-Tab."""
 NAMED = {
+    'current': dict(note='the layer James ended up flashing (export a2a0c6a8): final with # @ \\ rearranged on the right',
+        rows='·  *  ]  [  ;  `     \\  ^  %  $  @\n!  }  {  =  "  &     #  ⌫  )  ␣  ⏎\n~  ?  |  <  >  +     ·  ⌦  ⇤\n      (  :  -',
+        extra={}),
+    'elixir': dict(note='elixir_search.py --prefs: Elixir-heavy mix, no } on a thumb, - on the left, tidy brackets (Elixir 428.8, C# 308.2)',
+        rows='$  !  ?  [  ]  &     \\  #  %  @  ^\n*  {  }  =  :  ;     `  ⌫  )  ␣  ⏎\n·  ~  <  |  >  +     ·  ⌦  ⇤\n      (  "  -',
+        extra={}),
+    'elixir_free': dict(note='elixir_search.py without --prefs: Elixir-heavy mix, unconstrained best (Elixir 426.3, C# 309.4)',
+        rows='$  !  ?  `  ]  &     \\  [  -  @  ^\n*  %  {  =  :  ;     #  ⌫  )  ␣  ⏎\n·  ~  <  |  >  +     ·  ⌦  ⇤\n      (  "  }',
+        extra={}),
     'final': dict(note='the layer James chose, committed in his repo at 5e8e5ef',
         rows='·  *  ]  [  ;  `     #  ^  %  $  \\\n!  }  {  =  "  &     @  ⌫  )  ␣  ⏎\n~  ?  |  <  >  +     ·  ⌦  ⇤\n      (  :  -',
         extra={}),
