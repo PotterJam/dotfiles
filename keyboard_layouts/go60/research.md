@@ -9,17 +9,21 @@ The full study (corpus, effort model, every candidate layout) is an Amp artifact
 Reached with the right thumb (`&sl 1` on position 59). `·` is empty or pass-through.
 
 ```
-·  *  ]  [  ;  `     #  ^  %  $  \
-!  }  {  =  "  &     @  ⌫  )  ␣  ⏎
-~  ?  |  <  >  +     ⌦  ⇥  ⇤  ,  .
-      (  :  -
+·  *  ]  [  ?  `     %  ^  -  $  \
+!  }  {  =  "  &     #  ⌫  )  ␣  ⏎
+~  @  |  <  >  +     ⌦  ⇥  ⇤  ,  .
+      (  :  ;
 ```
 
 Rows are top, home, bottom, then the left thumb keys (inner, middle, outer). The left hand is drawn outer pinky column first; the right hand inner index column first. `⌫` Backspace, `⌦` Delete, `⇥` Tab, `⇤` Shift-Tab. The number row and the row below the bottom row hold no symbols.
 
-This is the study's "B-min" layout (score 334.2) with three hand-made changes: `[ ]` and `{ }` are closing-first, and `!` and `?` are swapped. It scores 334.6 (Elixir 440.5, C# 307.3, TS 427.5, JS 468.9, English 73.7).
+It scores 333.7 (Elixir 443.1, C# 300.8, TS 425.7, JS 469.6, English 74.2). In `symbols-model` it is the named layout `current`.
 
-From the layout that was on the keyboard before (MoErgo editor uuid `f784e0c0-3356-485b-bab0-1bbdcd932f0c`), 18 of 27 symbols move. Staying put: `;` `=` `"` `&` `~` `|` `>` `+` `:`, plus Backspace, Space, Enter and Shift-Tab. Tab and Delete move, and the Ctrl, Alt, Gui and Shift keys on the right top row are gone from this layer.
+History:
+
+- `5e8e5ef`: the study's "B-min" layout (334.2) with `[ ]` and `{ }` closing-first and `!` and `?` swapped. 18 of 27 symbols moved from the layout before it (MoErgo editor uuid `f784e0c0-3356-485b-bab0-1bbdcd932f0c`).
+- `c3bf7ef`: what I flashed after tweaking it in the editor (export `a2a0c6a8`, named layout `a2a0c6a8`, 336.5).
+- Hyphen change: `->` felt harder with `-` on the outer thumb. `-` moved to the right ring top key, `;` to the outer thumb (cheap at line ends in C# and TS, rare in Elixir), `%` to the right inner top key, `\` to the right outer pinky, `?` to the left inner top key and `@` to the left ring bottom key. Six symbols moved; the score went from 336.5 to 333.7 and Elixir stayed level. Swapping `@` and `+` for symmetry was rejected because it costs Elixir about 2 points.
 
 ## My preferences
 
@@ -30,7 +34,7 @@ About my hands, tested on the keyboard unless marked as a guess:
 - The right bottom row is cramped while the layer thumb is held.
 - The row below the bottom row (positions 48 to 50) is very hard to hit. Do not put symbols there.
 - The outer pinky column is hard to roll from, so nothing that starts a common pair goes there. `;` on the left outer home key was bad.
-- The left inner top key felt like a rough place for `?`.
+- The left inner top key felt like a rough place for `?`. It is back there after the hyphen change; whether it feels better than the left ring bottom key is still to be confirmed.
 - I was wary of common symbols on the right hand, the same hand as the layer thumb. `)` on the right middle home key is the one I accepted. How it feels with the thumb held is still to be confirmed (guess).
 
 About how I type:
@@ -47,7 +51,8 @@ About the layer:
 - `?`, `!` and `"` stay on the left hand, because I use them in prose.
 - `^`, `$` and Tab sit on the same keys as on the Navigation layer.
 - Bracket pairs must make sense. Side by side in either order is fine, and so is a pair enclosing other symbols in one row (`< | * >`). All pairs should follow a similar pattern. Splitting the halves across unrelated keys for a small score gain is not acceptable. `(` on the inner thumb with `)` on the right home row is the one split I accepted.
-- `}` on a thumb key is overkill, and `-` belongs on the left hand.
+- `}` on a thumb key is overkill.
+- `-` was first kept on the left hand. After living with it on the outer thumb, I moved it to the right ring top key so `->` alternates hands.
 
 ## What the study found
 

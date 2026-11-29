@@ -601,7 +601,12 @@
         "value": "&kp",
         "params": [
           {
-            "value": "SEMI"
+            "value": "LS",
+            "params": [
+              {
+                "value": "FSLH"
+              }
+            ]
           }
         ]
       },
@@ -610,27 +615,6 @@
         "params": [
           {
             "value": "GRAVE"
-          }
-        ]
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "BSLH"
-          }
-        ]
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "LS",
-            "params": [
-              {
-                "value": "N6"
-              }
-            ]
           }
         ]
       },
@@ -654,9 +638,17 @@
             "value": "LS",
             "params": [
               {
-                "value": "N4"
+                "value": "N6"
               }
             ]
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "MINUS"
           }
         ]
       },
@@ -667,9 +659,17 @@
             "value": "LS",
             "params": [
               {
-                "value": "N2"
+                "value": "N4"
               }
             ]
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "BSLH"
           }
         ]
       },
@@ -822,7 +822,7 @@
             "value": "LS",
             "params": [
               {
-                "value": "FSLH"
+                "value": "N2"
               }
             ]
           }
@@ -966,7 +966,7 @@
         "value": "&kp",
         "params": [
           {
-            "value": "MINUS"
+            "value": "SEMI"
           }
         ]
       },

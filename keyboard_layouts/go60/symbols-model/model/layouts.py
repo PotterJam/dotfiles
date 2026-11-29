@@ -55,7 +55,10 @@ def get(name):
 Rows: top = keys 12-17 then 18-22; home = 24-29 then 30-34; bottom = 36-41 then 42-44 (Delete, Tab, Shift-Tab; not scored); thumbs = 54, 55, 56.
 Tokens: a symbol, a dot for an empty key or one that holds no layer symbol, ⌫ Backspace, ␣ Space, ⏎ Enter, ⌦ Delete, ⇥ Tab, ⇤ Shift-Tab."""
 NAMED = {
-    'current': dict(note='the layer James ended up flashing (export a2a0c6a8): final with # @ \\ rearranged on the right',
+    'current': dict(note='a2a0c6a8 with - moved to the right ring top key and ; to the outer thumb (James, after the hyphen study)',
+        rows='·  *  ]  [  ?  `     %  ^  -  $  \\\n!  }  {  =  "  &     #  ⌫  )  ␣  ⏎\n~  @  |  <  >  +     ·  ⌦  ⇤\n      (  :  ;',
+        extra={}),
+    'a2a0c6a8': dict(note='the layer James flashed before the hyphen study (export a2a0c6a8): final with # @ \\ rearranged on the right',
         rows='·  *  ]  [  ;  `     \\  ^  %  $  @\n!  }  {  =  "  &     #  ⌫  )  ␣  ⏎\n~  ?  |  <  >  +     ·  ⌦  ⇤\n      (  :  -',
         extra={}),
     'elixir': dict(note='elixir_search.py --prefs: Elixir-heavy mix, no } on a thumb, - on the left, tidy brackets (Elixir 428.8, C# 308.2)',
