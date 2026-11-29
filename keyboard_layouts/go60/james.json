@@ -566,6 +566,80 @@
         "value": "&trans"
       },
       {
+        "value": "&trans"
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "LS",
+            "params": [
+              {
+                "value": "N8"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "RBKT"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "LBKT"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "SEMI"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "GRAVE"
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "LS",
+            "params": [
+              {
+                "value": "N3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "value": "&kp",
+        "params": [
+          {
+            "value": "LS",
+            "params": [
+              {
+                "value": "N6"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "value": "&kp",
         "params": [
           {
@@ -585,7 +659,7 @@
             "value": "LS",
             "params": [
               {
-                "value": "LBKT"
+                "value": "N4"
               }
             ]
           }
@@ -595,15 +669,23 @@
         "value": "&kp",
         "params": [
           {
-            "value": "LBKT"
+            "value": "BSLH"
           }
         ]
+      },
+      {
+        "value": "&trans"
       },
       {
         "value": "&kp",
         "params": [
           {
-            "value": "RBKT"
+            "value": "LS",
+            "params": [
+              {
+                "value": "N1"
+              }
+            ]
           }
         ]
       },
@@ -627,91 +709,9 @@
             "value": "LS",
             "params": [
               {
-                "value": "N8"
+                "value": "LBKT"
               }
             ]
-          }
-        ]
-      },
-      {
-        "value": "&none"
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "LS",
-            "params": [
-              {
-                "value": "N6"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "BSPC"
-          }
-        ]
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "LS",
-            "params": [
-              {
-                "value": "N4"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "LS",
-            "params": [
-              {
-                "value": "N2"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "value": "&trans"
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "SEMI"
-          }
-        ]
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "LS",
-            "params": [
-              {
-                "value": "FSLH"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "value": "&kp",
-        "params": [
-          {
-            "value": "MINUS"
           }
         ]
       },
@@ -753,7 +753,12 @@
         "value": "&kp",
         "params": [
           {
-            "value": "BSLH"
+            "value": "LS",
+            "params": [
+              {
+                "value": "N2"
+              }
+            ]
           }
         ]
       },
@@ -761,12 +766,7 @@
         "value": "&kp",
         "params": [
           {
-            "value": "LS",
-            "params": [
-              {
-                "value": "N9"
-              }
-            ]
+            "value": "BSPC"
           }
         ]
       },
@@ -822,7 +822,7 @@
             "value": "LS",
             "params": [
               {
-                "value": "COMMA"
+                "value": "FSLH"
               }
             ]
           }
@@ -845,7 +845,12 @@
         "value": "&kp",
         "params": [
           {
-            "value": "GRAVE"
+            "value": "LS",
+            "params": [
+              {
+                "value": "COMMA"
+              }
+            ]
           }
         ]
       },
@@ -869,14 +874,19 @@
             "value": "LS",
             "params": [
               {
-                "value": "N3"
+                "value": "EQUAL"
               }
             ]
           }
         ]
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "DEL"
+          }
+        ]
       },
       {
         "value": "&kp",
@@ -890,7 +900,12 @@
         "value": "&kp",
         "params": [
           {
-            "value": "DEL"
+            "value": "LS",
+            "params": [
+              {
+                "value": "TAB"
+              }
+            ]
           }
         ]
       },
@@ -928,7 +943,7 @@
             "value": "LS",
             "params": [
               {
-                "value": "N1"
+                "value": "N9"
               }
             ]
           }
@@ -951,12 +966,7 @@
         "value": "&kp",
         "params": [
           {
-            "value": "LS",
-            "params": [
-              {
-                "value": "EQUAL"
-              }
-            ]
+            "value": "MINUS"
           }
         ]
       },
