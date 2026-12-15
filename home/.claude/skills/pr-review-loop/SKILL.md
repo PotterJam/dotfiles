@@ -20,6 +20,7 @@ Gather these before round one:
 3. The draft PR title and body, written or updated in round 0.
 4. What was actually run: which tests, which evals, with results. Only things that happened in this session or that James told you about. If nothing was run, that's the answer.
 5. The release-preflight report from round 0.
+6. The branch's commits with their bodies: `git log --reverse --format='%h %s%n%n%b' origin/<base>..HEAD`.
 
 Don't give the reviewer the authoring conversation. Its value is that it sees what a teammate sees: the task, the diff, the description. If something important only exists in the conversation, that's a finding in itself (it should be in the description).
 
@@ -53,7 +54,7 @@ Skip the scouts when the change has no real code in it: description-only edits, 
 
 ### Round 1: review
 
-Spawn a reviewer subagent (the Task/Agent tool in Claude Code) with the brief in `references/reviewer.md`, the five inputs above, and both scouts' output verbatim. Paste the inputs into the prompt or write them to files under `.git/pr-review/` and give it the paths. Ask it to return its review in the format the brief specifies.
+Spawn a reviewer subagent (the Task/Agent tool in Claude Code) with the brief in `references/reviewer.md`, the six inputs above, and both scouts' output verbatim. Paste the inputs into the prompt or write them to files under `.git/pr-review/` and give it the paths. Ask it to return its review in the format the brief specifies.
 
 If no subagent tool is available, run `claude -p` headless with the same brief so the reviewer still gets a clean context. Only if neither is possible, do the review yourself: re-read the brief, then read only the task, diff and description as if for the first time, and say in the hand-off that the review wasn't independent.
 
@@ -82,7 +83,7 @@ Three is a cap, not a target. If round three still has blocking findings, stop a
 
 When the loop ends on `approve` or only nits, get one review from a different model: GPT-6.2 Astra at low reasoning effort. It catches what a Claude reviewer and a Claude author both read past. It runs once and is not another round. Skip it when the loop stopped at the cap with blocking findings; those go to James first.
 
-In Amp, start it with `create_thread`, setting `model: "openai/gpt-6.2-astra"`, `effort: "low"` and `intent: "independent-review"`. If your Amp setup routes OpenAI models, nothing else needs selecting. The new thread can't see this checkout, so paste `references/reviewer.md` in full into its prompt, then the final five inputs (the diff itself, not a path) and the scouts' reports, and name the branch if it's pushed so it can read the code around the diff. Leave out earlier findings and responses, so the earlier rounds don't steer it. Tell it to do the review itself without editing, pushing or starting other threads, and to end with the review in the brief's format. Then `wait_for_threads` on it and read its review with `read_thread`.
+In Amp, start it with `create_thread`, setting `model: "openai/gpt-6.2-astra"`, `effort: "low"` and `intent: "independent-review"`. If your Amp setup routes OpenAI models, nothing else needs selecting. The new thread can't see this checkout, so paste `references/reviewer.md` in full into its prompt, then the final six inputs (the diff and commit log themselves, not paths) and the scouts' reports, and name the branch if it's pushed so it can read the code around the diff. Leave out earlier findings and responses, so the earlier rounds don't steer it. Tell it to do the review itself without editing, pushing or starting other threads, and to end with the review in the brief's format. Then `wait_for_threads` on it and read its review with `read_thread`.
 
 Where nothing can start a GPT-6.2 Astra reviewer, such as in Claude Code, skip this step and say so in the hand-off.
 
@@ -112,6 +113,10 @@ For an existing PR, apply the final body with `gh pr edit <n> --body-file <file>
 ## Keeping the description short
 
 The three things the reviewer checks (evals, tests, impact) replace text rather than adding to it. If a round makes the description longer, something went wrong: the reviewer should be cutting diff restatement at least as fast as it's adding substance. As a rough guide, a small PR (under ~100 changed lines, one concern) should have a body that fits on one screen, with most template answers one line or one word.
+
+## Small commits over a small PR
+
+Small commits matter more than a small PR. A big PR is fine if each of its commits reads alone; a 100-line PR in one tangled commit isn't. `pr-description` has the commit rules. Fix a commit-shape finding by splitting, reordering or rewording commits while the branch is unpushed. Once it's pushed, that needs a force push, so escalate it to James, along with any finding that the history needs a clean replacement PR.
 
 ## Repo specifics
 
