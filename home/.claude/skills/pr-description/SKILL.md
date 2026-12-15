@@ -2,12 +2,14 @@
 name: pr-description
 description: >-
   How James writes pull requests: the repo's PR template filled in his terse
-  style, title conventions, commit messages and the honesty rules he holds
-  himself to. Use this whenever creating, drafting, rewriting or reviewing a
-  PR description or PR title for James, including "open a PR for this",
-  "write the PR description", "make this a PR", "tidy up my PR body", or when
-  pushing a branch that will become a PR. Also use when he says a PR
-  description is too long, too AI, or doesn't match his other PRs.
+  style, title conventions, how to split work into commits and PRs, commit
+  messages and the honesty rules he holds himself to. Use this whenever
+  creating, drafting, rewriting or reviewing a PR description or PR title for
+  James, including "open a PR for this", "write the PR description", "make
+  this a PR", "tidy up my PR body", when splitting a branch into commits or a
+  feature into PRs, or when pushing a branch that will become a PR. Also use
+  when he says a PR description is too long, too AI, or doesn't match his
+  other PRs.
 ---
 
 # Pull requests, James's way
@@ -43,11 +45,11 @@ Answer each heading in as few words as it honestly takes. Some answers are usual
 
 ### Why do we need this?
 
-Two to four sentences. Who noticed, what they saw, why it matters. Mechanism over adjectives: "any save woke every open tab on the page" beats "caused significant resource usage". Stack context goes here too: "First of a three PR stack...", "The frontend has been merged so this is rollback safe (#123)". For a planned step of James's own feature, the stack link and one plain line are enough: "On top of #456, nothing reads the saved filters yet. This PR applies them." Don't retell the conversation that showed the gap or link the design doc.
+Two to four sentences. Who noticed, what they saw, why it matters, and the evidence when there is some: a trace, a repro, a screenshot. Mechanism over adjectives: "any save woke every open tab on the page" beats "caused significant resource usage". Stack context goes here too: "First of a three PR stack...", "The frontend has been merged so this is rollback safe (#123)". For a planned step of James's own feature, the stack link and one plain line are enough: "On top of #456, nothing reads the saved filters yet. This PR applies them." Don't retell the conversation that showed the gap or link the design doc.
 
 ### What does this PR change?
 
-The mechanism, in the reader's terms. One paragraph for a single change, bullets for several. Name the new type or field in backticks if a reviewer will search for it. Leave out detail the diff already shows. Name user settings the way users see them: 'If a user selected "Just mention it"', not "Under Just mention it". Frontend changes get a screenshot. If part of the work is deliberately left for a follow-up PR, say which PR or that it's coming.
+The mechanism, in the reader's terms. One paragraph for a single change, bullets for several. When the commits are split one step each (see Commits and slicing), make it a numbered list that matches the commits one to one, introduced with "It reads best commit by commit:". Name the new type or field in backticks if a reviewer will search for it. Leave out detail the diff already shows. Name user settings the way users see them: 'If a user selected "Just mention it"', not "Under Just mention it". Frontend changes get a screenshot. If part of the work is deliberately left for a follow-up PR, say which PR or that it's coming.
 
 ### What should reviewers pay attention to?
 
@@ -65,7 +67,7 @@ Other decisions are what was rejected, what was left out on purpose and where it
 
 ### How can this be checked?
 
-Steps a person actually performs, then what they should see. "Turn auto-save off, edit a field, then click Save. It should save once, leave auto-save off and show 'Saving…'." Use a bullet per step when there are more than two. Point at the log line or trace to look for, not its exact value. Paste the input or data you used in a code block under a line like "Input I've been using:".
+Steps a person actually performs, then what they should see. "Turn auto-save off, edit a field, then click Save. It should save once, leave auto-save off and show 'Saving…'." Say what should stay unchanged too, such as the flow next to the one you changed. Use a bullet per step when there are more than two. Point at the log line or trace to look for, not its exact value. Paste the input or data you used in a code block under a line like "Input I've been using:".
 
 ### Security implications
 
@@ -96,9 +98,18 @@ Usually `Yes`. If not, what else and in what order.
 
 Apply the labels the repo uses for this kind of change (team, area, frontend-only, database changes). Check James's recent PRs in the repo for the usual set.
 
-## Commit messages
+## Commits and slicing
 
-One line, imperative, sentence case, no ticket, no trailing full stop: "Drop redundant comments and simplify the null check", "Throw on unknown types again". A body only when the one line can't carry the why. Attribution trailers as the session requires.
+Small commits matter more than a small PR. A 500-line PR reviews easily when each commit is one step a reviewer can check alone, about 40 lines and 2 files, and each builds and passes its tests on its own.
+
+- Order them as a prep refactor with no behaviour change, then the new capability with nothing using it yet, then wiring it in one call site per commit, then the follow-up fixes the change exposed. For layered work go migration, store, service, endpoint, UI.
+- Bug and security fixes start with a commit holding the failing test, then the fix.
+- Renames, moves and removals get their own commit or PR, which says "No behaviour change".
+- If review fixups make the history hard to read, open a clean replacement PR and link the old one: "Replaces #123, which had the same changes spread across review fixups."
+
+Slice a big feature into PRs that ship dark: the rename or refactor first, then the backend and additive schema, released before anything uses them, then the frontend, then removing the flag and the cleanup as separate PRs. Every PR's "Why" names its place in the chain ("Slice 2 of the saved filters plan", "Follow up to #…", "the frontend is #…") and what it doesn't do yet: "Nobody can actually apply a saved filter yet."
+
+Commit headlines are plain-English imperatives about what the system now does, sentence case, no ticket, no trailing full stop: "Record who approved each export", "Throw on unknown types again", not "Add tests" or "Update service". Every non-trivial commit has a body saying why, what's deliberately left for later ("Nothing writes them yet", "which the next commit closes") and any compatibility facts, such as what old code does with a new column. Attribution trailers as the session requires.
 
 ## Honesty rules
 
@@ -117,7 +128,8 @@ Conversational, full sentences, first person where natural ("I use this input to
 
 - Every template heading present, in order, HTML comments gone?
 - Does "Why" say who noticed and what they saw, or for a planned step, what this PR makes happen in one line?
-- Does "What" describe the mechanism, not the benefit?
+- Does "What" describe the mechanism, not the benefit, and number the commits when they're one step each?
+- Does each commit do one step, with a behaviour headline and a body when it's non-trivial?
 - Does the reviewer section open with "Main thing to focus on is:" and one decision?
 - Is anything untested, unrun, or left for later called out?
 - Any `[who raised this?]` or other bracketed markers left? List them in your reply so James fills them in before the PR opens.
