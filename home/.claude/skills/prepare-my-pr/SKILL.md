@@ -1,9 +1,9 @@
 ---
-name: "pr-review-loop"
-description: 'The one pass to run before a PR goes up. Runs release-preflight and behaviour-tests on the branch first, then hands the change to a fresh reviewer agent that reads it the way a teammate would, fixes what it finds and goes round again until it would approve. The reviewer cares about three things: evals for anything that changes agent or prompt behaviour, tests, and impact on the rest of the system, plus whether the description is short and sounds like James rather than an AI. Use this whenever James is about to open a PR, push a branch for review, wants existing patterns or duplicated code checked before review, says "review this before I put it up", "run the review loop", "would a teammate approve this", "is this PR grim to review", or when a hook says a PR review is required. Also use on an existing PR number when he asks for it to be reviewed and tightened up.'
+name: prepare-my-pr
+description: 'Prepares and fixes James’s branch before opening a PR or pushing for review. Runs preflight, behaviour tests, scouts and independent review rounds. Use for “run the review loop”, “review this before I put it up”, a required review hook or tightening up his own PR. For a read-only PR review use review-teammate-pr.'
 ---
 
-# PR review loop
+# Prepare my PR for review
 
 A PR an agent wrote tends to fail review in a predictable way: the description restates the diff at length and skips the things the reviewer actually wants to know. A teammate's feedback on one of James's PRs put it plainly. The text they cared about was the thinking around evals, the thinking around tests, and the impact on the system. That should have been all the text.
 
@@ -15,8 +15,8 @@ This is the single entry point before a PR goes up. It runs `release-preflight` 
 
 Gather these before round one:
 
-1. The task: ticket, Slack thread, or prompt the change came from. The reviewer needs it to judge whether behaviour was asked for.
-2. The diff against the base branch: `git diff origin/<base>...HEAD` (or `gh pr diff <n>` for an existing PR). Use the real base branch: the repo's default branch (check it, don't assume main).
+1. Read `references/review-preferences.md`. Establish intent from the ticket, Slack thread or prompt and linked decisions. Give the reviewer the relevant source excerpts and links, including disagreements and gaps.
+2. The diff against the base branch: `git diff origin/<base>...HEAD` (or `gh pr diff <n>` for an existing PR). Use the PR's actual target, otherwise the intended branch or repo default.
 3. The draft PR title and body, written or updated in round 0.
 4. What was actually run: which tests, which evals, with results. Only things that happened in this session or that James told you about. If nothing was run, that's the answer.
 5. The release-preflight report from round 0.
@@ -54,7 +54,7 @@ Skip the scouts when the change has no real code in it: description-only edits, 
 
 ### Round 1: review
 
-Spawn a reviewer subagent (the Task/Agent tool in Claude Code) with the brief in `references/reviewer.md`, the six inputs above, and both scouts' output verbatim. Paste the inputs into the prompt or write them to files under `.git/pr-review/` and give it the paths. Ask it to return its review in the format the brief specifies.
+For every reviewer including Astra, the brief is `references/review-preferences.md` followed by `references/reviewer.md`. Spawn a reviewer subagent with the brief, the six inputs above and any scout reports verbatim. Paste the inputs into the prompt or write them to files under `.git/pr-review/` and give it the paths. Ask it to return its review in the format the brief specifies.
 
 If no subagent tool is available, run `claude -p` headless with the same brief so the reviewer still gets a clean context. Only if neither is possible, do the review yourself: re-read the brief, then read only the task, diff and description as if for the first time, and say in the hand-off that the review wasn't independent.
 
@@ -83,7 +83,7 @@ Three is a cap, not a target. If round three still has blocking findings, stop a
 
 When the loop ends on `approve` or only nits, get one review from a different model: GPT-6.2 Astra at low reasoning effort. It catches what a Claude reviewer and a Claude author both read past. It runs once and is not another round. Skip it when the loop stopped at the cap with blocking findings; those go to James first.
 
-In Amp, start it with `create_thread`, setting `model: "openai/gpt-6.2-astra"`, `effort: "low"` and `intent: "independent-review"`. If your Amp setup routes OpenAI models, nothing else needs selecting. The new thread can't see this checkout, so paste `references/reviewer.md` in full into its prompt, then the final six inputs (the diff and commit log themselves, not paths) and the scouts' reports, and name the branch if it's pushed so it can read the code around the diff. Leave out earlier findings and responses, so the earlier rounds don't steer it. Tell it to do the review itself without editing, pushing or starting other threads, and to end with the review in the brief's format. Then `wait_for_threads` on it and read its review with `read_thread`.
+In Amp, start it with `create_thread`, setting `model: "openai/gpt-6.2-astra"`, `effort: "low"` and `intent: "independent-review"`. The new thread can't see this checkout, so paste both brief files in full into its prompt, then the final six inputs (the diff and commit log themselves, not paths) and the scouts' reports, and name the branch if it's pushed so it can read the code around the diff. Leave out earlier findings and responses, so the earlier rounds don't steer it. Tell it to do the review itself without editing, pushing or starting other threads, and to end with the review in the brief's format. Then `wait_for_threads` on it and read its review with `read_thread`.
 
 Where nothing can start a GPT-6.2 Astra reviewer, such as in Claude Code, skip this step and say so in the hand-off.
 
@@ -91,14 +91,9 @@ Answer its findings the way you answer a round's (fix, push back, defer, escalat
 
 ### Hand-off
 
-Tell James, briefly:
+Lead with readiness and any decisions for James. Give the private briefing for the final code, including design choices made on his behalf. Surface unresolved findings, disputed pushbacks and unchecked risks even if the last reviewer approved.
 
-- the verdict and how many rounds it took
-- the preflight verdict, plus anything it left as not checked or needing a decision
-- what changed because of preflight, behaviour-tests and the review (one line each, tests cut included)
-- anything escalated or still open, and pushbacks the reviewer didn't accept
-- the Astra verdict and what you did with each of its findings, or why it was skipped
-- the final title and body, ready to paste or already applied
+Summarise verification last: rounds, preflight and Astra verdicts, tests and evals, skips and material fixes or cuts. Account for Astra's findings. Then give the final title and body separately, ready to paste or already applied.
 
 Then record that the review ran, so the hook lets the PR through:
 
@@ -125,7 +120,6 @@ Fill these in as they're learnt so later runs don't have to rediscover them.
 - Agent eval suite: TODO location and command. Until filled in, look for it in the repo and ask James if it isn't obvious.
 - Changes that need an eval: system prompts, skills, tool descriptions, anything shaping what the agent does in a conversation.
 - Test commands: TODO.
-- Base branch: the repo's default branch (check it, don't assume main).
 
 ## Hook
 

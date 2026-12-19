@@ -1,6 +1,6 @@
 ---
 name: pr-scout-patterns
-description: Used by the pr-review-loop skill. Searches the repo for existing code or established patterns a PR reinvents or ignores. Read-only.
+description: Used by the prepare-my-pr skill. Searches the repo for existing code or established patterns a PR reinvents or ignores. Read-only.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Claude Code PreToolUse hook (matcher: Bash).
-# Blocks `gh pr create` until the pr-review-loop skill has run for the current HEAD.
+# Blocks `gh pr create` until the prepare-my-pr skill has run for the current HEAD.
 # Escape hatch: PR_REVIEW_SKIP=1 in the environment Claude Code was started from.
 
 set -euo pipefail
@@ -32,7 +32,7 @@ if [[ -f "$git_dir/pr-review/$head" ]]; then
 fi
 
 cat >&2 << MSG
-PR review required: the pr-review-loop skill hasn't run for this commit ($head).
-Run the pr-review-loop skill on this branch first, then try opening the PR again.
+PR review required: the prepare-my-pr skill hasn't run for this commit ($head).
+Run the prepare-my-pr skill on this branch first, then try opening the PR again.
 MSG
 exit 2

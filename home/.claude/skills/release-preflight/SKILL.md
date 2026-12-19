@@ -14,7 +14,7 @@ An agent can write a correct change that breaks production, because correctness 
 > "We'll have to be careful releasing this. If we roll back, the old code won't be able to read the new format?"
 > "Since it's pre-existing code I'd lean towards keeping how it worked, just in case."
 
-This skill makes the author (usually an agent) answer them with evidence before a human has to ask. It is not a general code review. `pr-review-loop` does that, and `pr-description` writes the description. This produces the facts those two need.
+This skill makes the author (usually an agent) answer them with evidence before a human has to ask. It is not a general code review. `prepare-my-pr` does that, and `pr-description` writes the description. This produces the facts those two need.
 
 ## The rule that matters most
 

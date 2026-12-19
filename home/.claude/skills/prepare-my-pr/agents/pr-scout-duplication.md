@@ -1,6 +1,6 @@
 ---
 name: pr-scout-duplication
-description: Used by the pr-review-loop skill. Searches the repo for duplicated code within a PR's changes that should be consolidated. Read-only.
+description: Used by the prepare-my-pr skill. Searches the repo for duplicated code within a PR's changes that should be consolidated. Read-only.
 tools: Read, Grep, Glob, Bash
 model: sonnet
 ---

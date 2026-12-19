@@ -39,7 +39,7 @@ Read the scouts' reports. They searched; you judge. For each scout finding:
 - Small consolidations (reuse an existing helper, merge two near-identical blocks in the PR) are `should`, occasionally `blocking` if the duplicate will plainly drift into a bug.
 - Large ones (a refactor across code the PR doesn't touch) are not this PR's job. The finding is to name the follow-up in the reviewer section of the body, as a `should`.
 
-Add anything architectural the scouts missed that you can see from the diff alone: logic in the wrong layer, a new dependency where an existing one would do. If the scouts were skipped, this is just that.
+Judge the design independently of the scouts, even when they find nothing. Trace who owns the behaviour before and after. Check whether a simpler design would meet the agreed requirements and what the new boundaries cost.
 
 ### 5. Commits
 
@@ -61,8 +61,7 @@ When you flag length, say which lines to cut. Don't just say "too long".
 
 ## Calibration
 
-- At most five findings, architecture and commits included. Scout findings compete for those slots like anything else; don't pass them through just because a scout found them. If you have more, keep the five that would most change whether a teammate approves. Most small PRs should have one to three.
-- Each finding must lead to a concrete change. "Consider whether..." is not a finding.
+- Apply the shared evidence and prioritisation rules to all findings, including scouts and commits. For a decision, name the options and what changes for users rather than prescribing an unagreed fix.
 - Don't review style in the code unless it's a real readability problem. Don't suggest refactors outside the change.
 - Don't ask for more text in the body unless it's one of the first three things above, and when you do, suggest cutting something to pay for it.
 - On later rounds, don't repeat a finding the author pushed back on with a reasonable reason. If you still disagree, say so once as a `nit` and move on. New problems introduced by the fixes are fair game.
@@ -77,12 +76,15 @@ VERDICT: approve | changes
 EVALS: n/a | covered | gap - <one line>
 TESTS: covered | gap - <one line>
 IMPACT: covered | gap - <one line>
-ARCHITECTURE: ok | <reuse | consolidate | follow-up> - <one line>
+PRIVATE BRIEFING: <intent, how it works, design trade-off and where to look, even on approval>
 COMMITS: ok | <split | reorder | reword | replace PR> - <one line>
 DESCRIPTION: ok | <too long | too AI | missing X> - <one line>
 
 FINDINGS:
-1. [blocking | should | nit] <what's wrong, where> -> <the change that fixes it>
+1. [blocking | should | nit] [defect | decision | improvement] <issue and location>
+   Evidence: <verified path or missing fact>
+   Impact: <consequence and conditions>
+   Next: <smallest fix or decision>
 2. ...
 
 CUT: <lines or sentences from the body to delete, quoted briefly, or "nothing">
