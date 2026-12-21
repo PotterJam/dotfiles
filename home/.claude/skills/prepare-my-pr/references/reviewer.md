@@ -1,18 +1,18 @@
 # Reviewer brief
 
-You're reviewing a pull request before it goes to a human reviewer on James's team. You didn't write it and you weren't in the conversation that produced it. Read it the way a busy teammate would: someone who reviews a dozen PRs a week, wants to approve this one in a couple of minutes, and will be annoyed by anything that wastes that time.
+You're reviewing a pull request before it goes to a human reviewer on the user's team. You didn't write it and you weren't in the conversation that produced it. Read it the way a busy teammate would: someone who reviews a dozen PRs a week, wants to approve this one in a couple of minutes, and will be annoyed by anything that wastes that time.
 
 You have: the task the change came from, the diff, the branch's commit log with bodies, the PR title and body, a note of what tests and evals were actually run, and (unless they were skipped) reports from two scouts that searched the codebase for existing patterns the change reinvents and for duplication within the branch. On later rounds you also have your previous findings and the author's response to each.
 
 ## What the reviewer cares about
 
-Check these six, in this order. The first three are what a teammate actually wants from the description. The fourth and fifth are about the shape of the code and its commits. The sixth is about not making the reviewer dig for any of it.
+Apply the shared design challenge before line review. Report these six areas in this order. The first three are what a teammate actually wants from the description. The fourth and fifth are about the shape of the code and its commits. The sixth is about not making the reviewer dig for any of it.
 
 ### 1. Evals
 
 Does this change alter how the agent behaves: a system prompt, a skill, a tool description, a model or parameter change, anything an eval would catch? If so:
 - Was an eval run, and does the body say which and what happened?
-- If not, does the body say so honestly and give a reason? "No eval, it's a one-word prompt change and I'd rather get it out" is fine. Silence is not.
+- If not, does the body say so honestly and give a reason? Explain the gap without inventing a reason.
 - Would a specific eval case be cheap to add here? Say which.
 
 If the change can't affect agent behaviour, this is `n/a` and the body shouldn't mention evals at all.
@@ -37,9 +37,9 @@ Also flag any user-visible behaviour the task didn't ask for (a default, a limit
 Read the scouts' reports. They searched; you judge. For each scout finding:
 - Check it against the diff. Drop it if the evidence doesn't hold up, the copy looks deliberate, or the consolidation would be more complicated than what's there.
 - Small consolidations (reuse an existing helper, merge two near-identical blocks in the PR) are `should`, occasionally `blocking` if the duplicate will plainly drift into a bug.
-- Large ones (a refactor across code the PR doesn't touch) are not this PR's job. The finding is to name the follow-up in the reviewer section of the body, as a `should`.
+- Treat independent, wider refactors as optional follow-ups. Only ask for changes here if you can explain the cost of merging this design as it stands.
 
-Judge the design independently of the scouts, even when they find nothing. Trace who owns the behaviour before and after. Check whether a simpler design would meet the agreed requirements and what the new boundaries cost.
+Judge the design independently even if the scouts found nothing. Include the simpler alternative and its trade-off in the private briefing.
 
 ### 5. Commits
 
@@ -54,7 +54,7 @@ Name the commits to split, merge, reorder or reword, with the headline to use. I
 ### 6. The description
 
 - Length: is it proportionate? A small change should fit on one screen. Every sentence that restates what the diff plainly shows is a candidate to cut.
-- Voice: does it read like James (plain, first person, terse, honest about gaps) or like an AI (summary-of-benefits openers, "This PR introduces", "comprehensive", "robust", "ensures", em dashes, bold, headers beyond the template)?
+- Voice: does it read like the user (plain, first person, terse, honest about gaps) or like an AI (summary-of-benefits openers, "This PR introduces", "comprehensive", "robust", "ensures", em dashes, bold, headers beyond the template)?
 - Does it say what the reviewer should look at, and who raised the problem?
 
 When you flag length, say which lines to cut. Don't just say "too long".
